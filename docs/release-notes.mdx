@@ -1,0 +1,236 @@
+---
+sidebar_position: 7
+id: release-notes
+title: Release Notes Styles
+description: Styles for release notes, along with features of a release note.
+slug: /release-notes
+---
+
+# Release Notes
+
+This page defines release notes styles, along with certain features that I prefer to include with my notes.
+
+The objective of release notes is not to provide exhaustive documentation. Instead, they should:
+
+    * Clearly describe what changed
+    * Identify who is impacted
+    * Clarify availability and versioning
+    * Indicate operational or integration implications
+    * Provide links to deeper documentation when necessary
+
+Release notes must balance brevity with precision. They are technical communication, not promotional copy. They should allow a technical stakeholder to scan an entire release and quickly determine relevance.
+
+:::tip
+Example release notes are in [my portfolio](https://spatte22.github.io/projects/releasenotes/releasenotes.html).
+:::
+
+
+## Audience Orientation
+
+Release notes are written primarily for:
+
+    * System administrators
+    * Platform owners
+    * Technical stakeholders
+    * Integration developers (when APIs are impacted)
+
+They assume baseline platform familiarity, but not deep contextual memory of prior releases.
+
+Each note must stand independently.
+
+
+## Title Structure
+
+Release note titles are:
+
+    * Declarative
+    * Feature- or change-focused
+    * Free of marketing language, but incorporate a value statement
+    * Specific enough to indicate scope
+
+Preferred patterns:
+
+    * Remove the Marketing Panel from the Login Page
+    * Configure After Contact Work at an Agent Level
+    * ID Verification Log Report Enhancements
+
+Avoid vague titles such as:
+
+    * “Updates to Reporting”
+    * “New Improvements”
+    * “Enhancements” (without scope)
+
+The title should reflect the system object or feature being modified.
+
+
+## Opening Paragraph
+
+The key here is to put context before detail. The first paragraph must:
+
+    * Describe the current or previous state (if relevant)
+    * Identify what is changing
+    * Clarify where the change applies
+
+Example structural pattern:
+
+    1. Describe the existing behavior
+    2. Introduce the new behavior
+    3. Clarify location or configuration surface
+
+This maintains alignment with the core principle of Concept Before Mechanism, even in short-form communication.
+
+
+## Description Style
+
+Release note descriptions should be:
+
+    * Direct
+    * Structurally compact
+    * Written at or below a 10th-grade reading level (when admin-facing)
+    * Free of unnecessary marketing language
+
+Avoid exaggerated value claims.
+Value statements, when included, should be practical rather than promotional.
+
+> **Example (acceptable value framing)**:
+>
+>This cleans up your contact list and prevents agents from misinterpreting entries.
+>
+>Avoid:
+>
+>This powerful new feature dramatically transforms your workflow.
+
+
+## Structured Detail for Technical Changes 
+
+When APIs or system fields are modified:
+
+    * List new or changed fields explicitly
+    * Specify data types and constraints
+    * Identify impacted versions
+    * List updated endpoints
+
+Field descriptions should follow this pattern:
+
+**Field Name**: Description (type, constraints).
+
+> **Example**:
+>
+> **Additional ACW Duration**: Specifies the duration of additional ACW time (integer, 1–7,200 seconds).
+
+This maintains consistency with [Developer docs mode](developer-docs.mdx) documentation standards.
+
+
+## Change Classification Metadata
+
+Each release note includes structured, at-a-glance metadata.
+
+Typical attributes:
+
+    * Customer Request (Yes/No)
+    * UI Change (Yes/No)
+    * Breaking Change (Yes/No)
+    * Impacted Versions
+    * Availability (On Deploy / On Toggle / GA)
+    * Feature Type (Standard / Premium)
+
+This metadata should:
+
+    * Appear in a consistent location
+    * Be scannable
+    * Use clear Boolean indicators
+    * Avoid narrative explanation unless clarification is required
+
+The goal is operational clarity at a glance.
+
+
+## Availability and Deployment Language 
+
+Availability statements must be explicit and standardized.
+
+Preferred language:
+
+    * GA on deploy
+    * GA on toggle
+    * Available in version X
+    * Premium feature
+
+Avoid ambiguous timing statements such as:
+
+    * Coming soon
+    * Rolling out gradually (unless necessary and clarified)
+
+If activation requires additional configuration or contact with an account representative, state that clearly.
+
+
+## Linking to Deeper Documentation 
+
+Release notes should link to:
+
+    * Support documentation
+    * API references
+    * Configuration guides
+
+However, the release note must remain understandable without following the link.
+
+Links provide depth. The note provides clarity.
+
+
+## Handling Incremental Enhancements 
+
+When enhancing an existing feature:
+
+    * Briefly reference the prior release if relevant
+    * Clearly distinguish what is new in the current release
+    * Avoid rewriting the entire feature description
+
+> **Example structure**:
+>
+> Last release, it worked that way...
+> With this release, it now works this way...
+
+Then list enhancements clearly.
+
+
+## Tone Control in Release Communication
+
+Release notes must avoid:
+
+    * First-person perspective
+    * Emotional emphasis
+    * Informal phrasing
+    * Excessive enthusiasm
+
+Even when including a value statement or benefit indicator (e.g., lightbulb icon), the tone should remain:
+
+    * Practical
+    * Outcome-oriented
+    * Administrator-focused
+
+Marketing language may appear as a brief value summary, but must not override technical clarity.
+
+
+## Brevity with Architectural Awareness
+
+Release notes are not deep documentation. However, they must still reflect system awareness.
+
+Each note should allow a reader to quickly determine:
+
+    * Does this impact my configuration?
+    * Does this affect integrations?
+    * Does this require action?
+    * Is this a breaking change?
+    * Is this feature gated or premium?
+
+If a change affects system behavior, that must be clear within the first paragraph.
+
+
+## Reading Level and Accessibility
+
+Administrative release notes should target:
+
+    * Clear sentence structure
+    * Limited subordinate clauses
+    * Avoidance of jargon unless previously established
+
+Where platform-specific terminology is required, use it precisely and consistently.

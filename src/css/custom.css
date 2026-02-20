@@ -1,0 +1,64 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+/* DEFAULT DOCUSAURUS SHADES
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  */
+  --ifm-color-primary: #ff4d00;
+  --ifm-color-primary-dark: #e64500;
+  --ifm-color-primary-darker: #d94200;
+  --ifm-color-primary-darkest: #b33600;
+  --ifm-color-primary-light: #ff6120;
+  --ifm-color-primary-lighter: #ff6a2e;
+  --ifm-color-primary-lightest: #ff7d4d;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  /* DEFAULT DOCUSAURUS SHADES
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  */
+  --ifm-color-primary: #ff6a2e;
+  --ifm-color-primary-dark: #ff5a18;
+  --ifm-color-primary-darker: #f55010;
+  --ifm-color-primary-darkest: #d94200;
+  --ifm-color-primary-light: #ff7a45;
+  --ifm-color-primary-lighter: #ff8252;
+  --ifm-color-primary-darkest: #ff9970;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+
+/*  Change bg color of header on homepage; by default, it's bright orange */
+.hero {
+  background-color: #303846;   /* Same as footer */
+  color: white;
+}
+
+.homepage-image {
+  max-width: 200px;
+  margin-bottom: 2em;
+}
+
+div.row {
+  align-items: center;
+}
