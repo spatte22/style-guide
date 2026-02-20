@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Introduction
 
-This style guide defines the structural and tonal principles that **generally* govern my documentation work. It reflects an enterprise-grade documentation approach influenced by previous teams I've worked with and institutional standards, like the [Google](https://developers.google.com/style/) and [Microsoft](https://learn.microsoft.com/en-us/style-guide/welcome/) style guides.
+This style guide defines the structural and tonal principles that **generally** govern my documentation work. It reflects an enterprise-grade documentation approach influenced by my previous teams, along with institutional standards, like the [Google](https://developers.google.com/style/) and [Microsoft](https://learn.microsoft.com/en-us/style-guide/welcome/) style guides.
 
 The intent of this guide is not to prescribe rigid formatting rules. Instead, it documents the architectural thinking patterns, structural standards, and communication principles that shape my writing across:
 
@@ -18,7 +18,7 @@ The intent of this guide is not to prescribe rigid formatting rules. Instead, it
 
 [Core Writing Principles](core-principles): Defines generic principles that apply to all my content. 
 
-[User Guide](user-guides), [Developer Docs](developer-docs), [Educator](educator-mode) Modes: Discuss styles that apply to different genres of content, like online help user guides or developer content.
+[User Guide](user-guides), [Developer Docs](developer-docs), [Educator](educator-mode): Discusses styles that apply to different modes of writing, like online help user guides or developer content.
 
 [Formatting Standards](formatting-standards): Covers more detailed formatting standards.
 

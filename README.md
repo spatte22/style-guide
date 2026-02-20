@@ -1,41 +1,38 @@
-# Website
+# Personal Style Guide
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+This is a simple style guide that  I built it with [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-## Installation
+## Introduction
 
-```bash
-yarn
-```
+This style guide defines the structural and tonal principles that **generally** govern my documentation work. It reflects an enterprise-grade documentation approach influenced by my previous teams, along with institutional standards, like the [Google](https://developers.google.com/style/) and [Microsoft](https://learn.microsoft.com/en-us/style-guide/welcome/) style guides.
 
-## Local Development
+The intent of this guide is not to prescribe rigid formatting rules. Instead, it documents the architectural thinking patterns, structural standards, and communication principles that shape my writing across:
 
-```bash
-yarn start
-```
+  * Enterprise administration documentation
+  * Platform configuration guides
+  * API and integration documentation
+  * Developer onboarding materials
+  * Release notes
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+## Style Guide Structure
 
-## Build
+**Core Writing Principles**: Defines generic principles that apply to all my content. 
 
-```bash
-yarn build
-```
+**User Guide**, **Developer Docs**, **Educator**: Discusses styles that apply to different modes of writing, like online help user guides or developer content.
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+**Formatting Standards**: Covers more detailed formatting standards.
 
-## Deployment
+**Release Notes Styles**: Addresses release notes.
 
-Using SSH:
 
-```bash
-USE_SSH=true yarn deploy
-```
 
-Not using SSH:
 
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
+:::warning
+This style guide is not comprehensive. Its purpose is to generally show my fallback writing style.
 
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+As a tenured writer, I am comfortable following any style.
+:::
+
+This style guide reflects a documentation philosophy centered on system awareness, structural clarity, and architectural precision.
+
+The objective is not simply to document interfaces, but to document behavior, relationships, and consequences within complex platforms.
